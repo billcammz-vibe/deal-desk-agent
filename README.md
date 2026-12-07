@@ -1,5 +1,7 @@
 # Deal Desk Agent
 
+[![tests](https://github.com/billcammz-vibe/deal-desk-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/billcammz-vibe/deal-desk-agent/actions/workflows/ci.yml)
+
 A multi-agent contract deal-desk: an **orchestrator** agent calls real tools in a loop
 it controls itself — extract clauses, check them against a playbook, assess risk,
 draft redlines, assemble a brief — and a separate **critic** agent reviews the result
@@ -30,7 +32,7 @@ built around two things that pattern doesn't have:
 Requires Python 3.11+.
 
 ```bash
-git clone https://github.com/<you>/deal-desk-agent.git
+git clone https://github.com/billcammz-vibe/deal-desk-agent.git
 cd deal-desk-agent
 python -m venv .venv && source .venv/bin/activate   # or: uv venv && source .venv/bin/activate
 pip install -r requirements-dev.txt                  # or: uv pip install -r requirements-dev.txt
