@@ -182,19 +182,28 @@ orchestrator happened to produce on a given run.
 ### Scorecard
 
 Run on `claude-sonnet-5-5` (orchestrator + critic) / `claude-haiku-5-5` (extraction +
-redline drafting), <!-- RUN_DATE --> on this repo's own API key, all 16 contracts,
+redline drafting), 2026-12-07 on this repo's own API key, all 16 contracts,
 default settings (no `--contracts` subset):
 
 | Metric | Result |
 |---|---|
-| Clause extraction (found/not-found) precision / recall / F1 | <!-- P_R_F1 --> |
-| Structured field accuracy | <!-- FIELD_ACC --> |
-| Playbook-verdict accuracy | <!-- VERDICT_ACC --> |
-| End-to-end task success rate | <!-- SUCCESS_RATE --> |
-| Critic catch rate (seeded severity-flip fault) | <!-- CATCH_RATE --> |
-| Avg critic rounds per contract | <!-- AVG_CRITIC --> |
-| Avg tool calls per contract | <!-- AVG_TOOLCALLS --> |
-| Avg tokens per contract | <!-- AVG_TOKENS --> |
+| Clause extraction (found/not-found) precision / recall / F1 | 1.000 / 1.000 / 1.000 (tp=91 fp=0 fn=0 tn=37) |
+| Structured field accuracy | 0.887 (134/151) |
+| Playbook-verdict accuracy | 0.965 (139/144) |
+| End-to-end task success rate | 0.688 (11/16) |
+| Critic catch rate (seeded severity-flip fault) | 1.000 (14/14 eligible contracts) |
+| Avg critic rounds per contract | 1.88 |
+| Avg tool calls per contract | 7.69 |
+| Avg tokens per contract | 45,667 in / 6,637 out |
+
+Extraction found/not-found is perfect, and the critic caught every seeded fault, but
+**end-to-end success is only 69%** — 5 of 16 contracts have at least one clause where a
+structured field (not whether the clause was found, but e.g. the exact cap_months or
+late-fee percentage) or a downstream playbook-verdict status didn't exactly match gold.
+That gap between near-perfect found/not-found and 69% full-success is the real,
+unflattering signal this harness exists to surface: getting the coarse answer right is
+much easier than getting every detail right, and only the latter is what a lawyer could
+actually rely on.
 
 Raw per-contract results: `eval/results.json` (regenerated each run, gitignored).
 
