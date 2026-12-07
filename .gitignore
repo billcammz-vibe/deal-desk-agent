@@ -13,6 +13,8 @@ venv/
 ._*
 traces/*.json
 !traces/.gitkeep
+briefs/*.json
+!briefs/.gitkeep
 eval/results.json
 .coverage
 htmlcov/
