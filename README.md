@@ -59,7 +59,7 @@ pytest
 | Variable | Required | Default | Notes |
 |---|---|---|---|
 | `ANTHROPIC_API_KEY` | yes | — | [console.anthropic.com/settings/keys](https://console.anthropic.com/settings/keys) |
-| `ANTHROPIC_MODEL` | no | `claude-sonnet-5-5` | Orchestrator + critic model |
+| `ANTHROPIC_MODEL` | no | `claude-haiku-5-5` | Orchestrator + critic model. Everything defaults to the cheapest tier; bump this to `claude-sonnet-5-5` or `claude-opus-5-5` for stronger reasoning at higher cost |
 | `ANTHROPIC_TOOL_MODEL` | no | `claude-haiku-5-5` | Model behind the two LLM-backed tools (see below) |
 
 ## Architecture
@@ -182,8 +182,13 @@ orchestrator happened to produce on a given run.
 ### Scorecard
 
 Run on `claude-sonnet-5-5` (orchestrator + critic) / `claude-haiku-5-5` (extraction +
-redline drafting), 2026-12-07 on this repo's own API key, all 16 contracts,
-default settings (no `--contracts` subset):
+redline drafting), 2026-12-07 on this repo's own API key, all 16 contracts, with
+`--contracts` unset. That was this project's *original* default; the orchestrator
+and critic now default to `claude-haiku-5-5` as well (see [Environment
+variables](#environment-variables)) to keep a run cheap out of the box, so a fresh
+`python -m eval.run_eval` with no overrides will use a cheaper model than the one
+this table reports and should be expected to score somewhat lower, especially on
+field accuracy. Set `ANTHROPIC_MODEL=claude-sonnet-5-5` to reproduce this table.
 
 | Metric | Result |
 |---|---|

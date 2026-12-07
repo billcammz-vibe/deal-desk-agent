@@ -12,7 +12,11 @@ from anthropic import Anthropic, APIConnectionError, APIStatusError, RateLimitEr
 
 from deal_desk.guardrails import retry_with_backoff
 
-DEFAULT_ORCHESTRATOR_MODEL = "claude-sonnet-5-5"
+# Haiku by default everywhere, including the orchestrator and critic -- this keeps
+# a run cheap out of the box. Override with ANTHROPIC_MODEL (and, if you want the
+# extraction/redline sub-calls on a different tier, ANTHROPIC_TOOL_MODEL) if you
+# want the orchestrator/critic reasoning on a stronger model.
+DEFAULT_ORCHESTRATOR_MODEL = "claude-haiku-5-5"
 DEFAULT_TOOL_MODEL = "claude-haiku-5-5"
 
 RETRYABLE_ERRORS = (APIConnectionError, RateLimitError, APIStatusError)
