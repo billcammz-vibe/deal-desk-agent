@@ -1,0 +1,25 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into between Aurora Fintech ("Vendor") and Candlewick Toys ("Customer"), collectively the "Parties".
+
+1. SERVICES. Vendor shall provide Customer with access to its software platform and related support services as described in one or more order forms referencing this Agreement.
+
+2. PAYMENT TERMS.
+Customer shall pay all invoiced fees within sixty (60) days of the invoice date ("Net 60"). Any amount not paid when due shall accrue a late fee of 1.5% per month on the outstanding balance.
+
+3. TERMINATION.
+Either party may terminate for material breach if such breach remains uncured thirty (30) days after written notice of the breach. Neither party may terminate this Agreement for convenience during the Term.
+
+4. INDEMNIFICATION.
+Each party shall indemnify, defend, and hold harmless the other party from and against any third-party claims arising from its breach of this Agreement or infringement of intellectual property rights. This obligation is mutual.
+
+5. CONFIDENTIALITY.
+Each party shall protect the other's Confidential Information using no less than reasonable care during the Term. These obligations terminate automatically upon expiration or termination of this Agreement.
+
+6. INTELLECTUAL PROPERTY.
+All intellectual property rights in any work product, customization, or configuration created under this Agreement, including Vendor's pre-existing IP incorporated therein, are hereby fully assigned to and owned exclusively by Customer.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date set forth in the applicable order form.
+
+Aurora Fintech (Vendor)
+Candlewick Toys (Customer)

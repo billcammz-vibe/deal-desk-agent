@@ -1,0 +1,905 @@
+{
+  "contract_01": {
+    "contract_id": "contract_01",
+    "vendor": "Nimbus Cloudworks",
+    "customer": "Riverton Retail Group",
+    "clauses": {
+      "payment_terms": {
+        "found": true,
+        "net_days": 30,
+        "late_fee_pct_per_month": 1.5,
+        "clause_type": "payment_terms",
+        "_variant": "meets"
+      },
+      "termination": {
+        "found": true,
+        "cure_period_days": 10,
+        "convenience_notice_days": 30,
+        "clause_type": "termination",
+        "_variant": "short_cure"
+      },
+      "liability_cap": {
+        "found": true,
+        "cap_months": 12,
+        "cap_multiple": 1.0,
+        "mutual": false,
+        "clause_type": "liability_cap",
+        "_variant": "one_sided"
+      },
+      "indemnification": {
+        "found": true,
+        "mutual": true,
+        "clause_type": "indemnification",
+        "_variant": "meets"
+      },
+      "confidentiality": {
+        "found": true,
+        "survives_termination": false,
+        "clause_type": "confidentiality",
+        "_variant": "no_survival"
+      },
+      "governing_law": {
+        "found": false,
+        "clause_type": "governing_law",
+        "_variant": "missing"
+      },
+      "auto_renewal": {
+        "found": true,
+        "renewal_term_months": 12,
+        "opt_out_notice_days": 180,
+        "clause_type": "auto_renewal",
+        "_variant": "long_optout"
+      },
+      "ip_assignment": {
+        "found": true,
+        "assignment_scope": "full",
+        "clause_type": "ip_assignment",
+        "_variant": "full_assignment"
+      }
+    }
+  },
+  "contract_02": {
+    "contract_id": "contract_02",
+    "vendor": "Fernwood Analytics",
+    "customer": "Maple & Co.",
+    "clauses": {
+      "payment_terms": {
+        "found": true,
+        "net_days": 60,
+        "late_fee_pct_per_month": 1.5,
+        "clause_type": "payment_terms",
+        "_variant": "net60"
+      },
+      "termination": {
+        "found": true,
+        "cure_period_days": 30,
+        "convenience_notice_days": null,
+        "clause_type": "termination",
+        "_variant": "no_convenience"
+      },
+      "liability_cap": {
+        "found": false,
+        "clause_type": "liability_cap",
+        "_variant": "missing"
+      },
+      "indemnification": {
+        "found": true,
+        "mutual": false,
+        "clause_type": "indemnification",
+        "_variant": "one_sided"
+      },
+      "confidentiality": {
+        "found": false,
+        "clause_type": "confidentiality",
+        "_variant": "missing"
+      },
+      "governing_law": {
+        "found": true,
+        "jurisdiction": "Delaware",
+        "clause_type": "governing_law",
+        "_variant": "meets"
+      },
+      "auto_renewal": {
+        "found": false,
+        "clause_type": "auto_renewal",
+        "_variant": "missing"
+      },
+      "ip_assignment": {
+        "found": false,
+        "clause_type": "ip_assignment",
+        "_variant": "missing"
+      }
+    }
+  },
+  "contract_03": {
+    "contract_id": "contract_03",
+    "vendor": "Qubit Logistics",
+    "customer": "Sunset Manufacturing",
+    "clauses": {
+      "payment_terms": {
+        "found": true,
+        "net_days": 30,
+        "late_fee_pct_per_month": 5.0,
+        "clause_type": "payment_terms",
+        "_variant": "high_fee"
+      },
+      "termination": {
+        "found": false,
+        "clause_type": "termination",
+        "_variant": "missing"
+      },
+      "liability_cap": {
+        "found": true,
+        "cap_months": 12,
+        "cap_multiple": 1.0,
+        "mutual": true,
+        "clause_type": "liability_cap",
+        "_variant": "meets"
+      },
+      "indemnification": {
+        "found": false,
+        "clause_type": "indemnification",
+        "_variant": "missing"
+      },
+      "confidentiality": {
+        "found": true,
+        "survives_termination": true,
+        "clause_type": "confidentiality",
+        "_variant": "meets"
+      },
+      "governing_law": {
+        "found": true,
+        "jurisdiction": "Elbonia",
+        "clause_type": "governing_law",
+        "_variant": "unusual"
+      },
+      "auto_renewal": {
+        "found": true,
+        "renewal_term_months": 12,
+        "opt_out_notice_days": 60,
+        "clause_type": "auto_renewal",
+        "_variant": "meets"
+      },
+      "ip_assignment": {
+        "found": true,
+        "assignment_scope": "limited",
+        "clause_type": "ip_assignment",
+        "_variant": "meets"
+      }
+    }
+  },
+  "contract_04": {
+    "contract_id": "contract_04",
+    "vendor": "BrightLedger",
+    "customer": "Keystone Logistics",
+    "clauses": {
+      "payment_terms": {
+        "found": false,
+        "clause_type": "payment_terms",
+        "_variant": "missing"
+      },
+      "termination": {
+        "found": true,
+        "cure_period_days": 30,
+        "convenience_notice_days": 30,
+        "clause_type": "termination",
+        "_variant": "meets"
+      },
+      "liability_cap": {
+        "found": true,
+        "cap_months": 6,
+        "cap_multiple": 1.0,
+        "mutual": true,
+        "clause_type": "liability_cap",
+        "_variant": "short_window"
+      },
+      "indemnification": {
+        "found": true,
+        "mutual": true,
+        "clause_type": "indemnification",
+        "_variant": "meets"
+      },
+      "confidentiality": {
+        "found": true,
+        "survives_termination": false,
+        "clause_type": "confidentiality",
+        "_variant": "no_survival"
+      },
+      "governing_law": {
+        "found": false,
+        "clause_type": "governing_law",
+        "_variant": "missing"
+      },
+      "auto_renewal": {
+        "found": true,
+        "renewal_term_months": 24,
+        "opt_out_notice_days": 60,
+        "clause_type": "auto_renewal",
+        "_variant": "long_term"
+      },
+      "ip_assignment": {
+        "found": true,
+        "assignment_scope": "full",
+        "clause_type": "ip_assignment",
+        "_variant": "full_assignment"
+      }
+    }
+  },
+  "contract_05": {
+    "contract_id": "contract_05",
+    "vendor": "Pixelforge Studios",
+    "customer": "Harborview Hospitality",
+    "clauses": {
+      "payment_terms": {
+        "found": true,
+        "net_days": 30,
+        "late_fee_pct_per_month": 1.5,
+        "clause_type": "payment_terms",
+        "_variant": "meets"
+      },
+      "termination": {
+        "found": true,
+        "cure_period_days": 10,
+        "convenience_notice_days": 30,
+        "clause_type": "termination",
+        "_variant": "short_cure"
+      },
+      "liability_cap": {
+        "found": true,
+        "cap_months": 12,
+        "cap_multiple": 1.0,
+        "mutual": false,
+        "clause_type": "liability_cap",
+        "_variant": "one_sided"
+      },
+      "indemnification": {
+        "found": true,
+        "mutual": false,
+        "clause_type": "indemnification",
+        "_variant": "one_sided"
+      },
+      "confidentiality": {
+        "found": false,
+        "clause_type": "confidentiality",
+        "_variant": "missing"
+      },
+      "governing_law": {
+        "found": true,
+        "jurisdiction": "Delaware",
+        "clause_type": "governing_law",
+        "_variant": "meets"
+      },
+      "auto_renewal": {
+        "found": true,
+        "renewal_term_months": 12,
+        "opt_out_notice_days": 180,
+        "clause_type": "auto_renewal",
+        "_variant": "long_optout"
+      },
+      "ip_assignment": {
+        "found": false,
+        "clause_type": "ip_assignment",
+        "_variant": "missing"
+      }
+    }
+  },
+  "contract_06": {
+    "contract_id": "contract_06",
+    "vendor": "Northstar DataCo",
+    "customer": "Bramblewood Foods",
+    "clauses": {
+      "payment_terms": {
+        "found": true,
+        "net_days": 60,
+        "late_fee_pct_per_month": 1.5,
+        "clause_type": "payment_terms",
+        "_variant": "net60"
+      },
+      "termination": {
+        "found": true,
+        "cure_period_days": 30,
+        "convenience_notice_days": null,
+        "clause_type": "termination",
+        "_variant": "no_convenience"
+      },
+      "liability_cap": {
+        "found": false,
+        "clause_type": "liability_cap",
+        "_variant": "missing"
+      },
+      "indemnification": {
+        "found": false,
+        "clause_type": "indemnification",
+        "_variant": "missing"
+      },
+      "confidentiality": {
+        "found": true,
+        "survives_termination": true,
+        "clause_type": "confidentiality",
+        "_variant": "meets"
+      },
+      "governing_law": {
+        "found": true,
+        "jurisdiction": "Elbonia",
+        "clause_type": "governing_law",
+        "_variant": "unusual"
+      },
+      "auto_renewal": {
+        "found": false,
+        "clause_type": "auto_renewal",
+        "_variant": "missing"
+      },
+      "ip_assignment": {
+        "found": true,
+        "assignment_scope": "limited",
+        "clause_type": "ip_assignment",
+        "_variant": "meets"
+      }
+    }
+  },
+  "contract_07": {
+    "contract_id": "contract_07",
+    "vendor": "Vertex Robotics",
+    "customer": "Ironclad Insurance",
+    "clauses": {
+      "payment_terms": {
+        "found": true,
+        "net_days": 30,
+        "late_fee_pct_per_month": 5.0,
+        "clause_type": "payment_terms",
+        "_variant": "high_fee"
+      },
+      "termination": {
+        "found": false,
+        "clause_type": "termination",
+        "_variant": "missing"
+      },
+      "liability_cap": {
+        "found": true,
+        "cap_months": 12,
+        "cap_multiple": 1.0,
+        "mutual": true,
+        "clause_type": "liability_cap",
+        "_variant": "meets"
+      },
+      "indemnification": {
+        "found": true,
+        "mutual": true,
+        "clause_type": "indemnification",
+        "_variant": "meets"
+      },
+      "confidentiality": {
+        "found": true,
+        "survives_termination": false,
+        "clause_type": "confidentiality",
+        "_variant": "no_survival"
+      },
+      "governing_law": {
+        "found": false,
+        "clause_type": "governing_law",
+        "_variant": "missing"
+      },
+      "auto_renewal": {
+        "found": true,
+        "renewal_term_months": 12,
+        "opt_out_notice_days": 60,
+        "clause_type": "auto_renewal",
+        "_variant": "meets"
+      },
+      "ip_assignment": {
+        "found": true,
+        "assignment_scope": "full",
+        "clause_type": "ip_assignment",
+        "_variant": "full_assignment"
+      }
+    }
+  },
+  "contract_08": {
+    "contract_id": "contract_08",
+    "vendor": "CrestLine Security",
+    "customer": "Willowdale Schools",
+    "clauses": {
+      "payment_terms": {
+        "found": false,
+        "clause_type": "payment_terms",
+        "_variant": "missing"
+      },
+      "termination": {
+        "found": true,
+        "cure_period_days": 30,
+        "convenience_notice_days": 30,
+        "clause_type": "termination",
+        "_variant": "meets"
+      },
+      "liability_cap": {
+        "found": true,
+        "cap_months": 6,
+        "cap_multiple": 1.0,
+        "mutual": true,
+        "clause_type": "liability_cap",
+        "_variant": "short_window"
+      },
+      "indemnification": {
+        "found": true,
+        "mutual": false,
+        "clause_type": "indemnification",
+        "_variant": "one_sided"
+      },
+      "confidentiality": {
+        "found": false,
+        "clause_type": "confidentiality",
+        "_variant": "missing"
+      },
+      "governing_law": {
+        "found": true,
+        "jurisdiction": "Delaware",
+        "clause_type": "governing_law",
+        "_variant": "meets"
+      },
+      "auto_renewal": {
+        "found": true,
+        "renewal_term_months": 24,
+        "opt_out_notice_days": 60,
+        "clause_type": "auto_renewal",
+        "_variant": "long_term"
+      },
+      "ip_assignment": {
+        "found": false,
+        "clause_type": "ip_assignment",
+        "_variant": "missing"
+      }
+    }
+  },
+  "contract_09": {
+    "contract_id": "contract_09",
+    "vendor": "Hearthstone CRM",
+    "customer": "Pacific Rim Freight",
+    "clauses": {
+      "payment_terms": {
+        "found": true,
+        "net_days": 30,
+        "late_fee_pct_per_month": 1.5,
+        "clause_type": "payment_terms",
+        "_variant": "meets"
+      },
+      "termination": {
+        "found": true,
+        "cure_period_days": 10,
+        "convenience_notice_days": 30,
+        "clause_type": "termination",
+        "_variant": "short_cure"
+      },
+      "liability_cap": {
+        "found": true,
+        "cap_months": 12,
+        "cap_multiple": 1.0,
+        "mutual": false,
+        "clause_type": "liability_cap",
+        "_variant": "one_sided"
+      },
+      "indemnification": {
+        "found": false,
+        "clause_type": "indemnification",
+        "_variant": "missing"
+      },
+      "confidentiality": {
+        "found": true,
+        "survives_termination": true,
+        "clause_type": "confidentiality",
+        "_variant": "meets"
+      },
+      "governing_law": {
+        "found": true,
+        "jurisdiction": "Elbonia",
+        "clause_type": "governing_law",
+        "_variant": "unusual"
+      },
+      "auto_renewal": {
+        "found": true,
+        "renewal_term_months": 12,
+        "opt_out_notice_days": 180,
+        "clause_type": "auto_renewal",
+        "_variant": "long_optout"
+      },
+      "ip_assignment": {
+        "found": true,
+        "assignment_scope": "limited",
+        "clause_type": "ip_assignment",
+        "_variant": "meets"
+      }
+    }
+  },
+  "contract_10": {
+    "contract_id": "contract_10",
+    "vendor": "Aurora Fintech",
+    "customer": "Candlewick Toys",
+    "clauses": {
+      "payment_terms": {
+        "found": true,
+        "net_days": 60,
+        "late_fee_pct_per_month": 1.5,
+        "clause_type": "payment_terms",
+        "_variant": "net60"
+      },
+      "termination": {
+        "found": true,
+        "cure_period_days": 30,
+        "convenience_notice_days": null,
+        "clause_type": "termination",
+        "_variant": "no_convenience"
+      },
+      "liability_cap": {
+        "found": false,
+        "clause_type": "liability_cap",
+        "_variant": "missing"
+      },
+      "indemnification": {
+        "found": true,
+        "mutual": true,
+        "clause_type": "indemnification",
+        "_variant": "meets"
+      },
+      "confidentiality": {
+        "found": true,
+        "survives_termination": false,
+        "clause_type": "confidentiality",
+        "_variant": "no_survival"
+      },
+      "governing_law": {
+        "found": false,
+        "clause_type": "governing_law",
+        "_variant": "missing"
+      },
+      "auto_renewal": {
+        "found": false,
+        "clause_type": "auto_renewal",
+        "_variant": "missing"
+      },
+      "ip_assignment": {
+        "found": true,
+        "assignment_scope": "full",
+        "clause_type": "ip_assignment",
+        "_variant": "full_assignment"
+      }
+    }
+  },
+  "contract_11": {
+    "contract_id": "contract_11",
+    "vendor": "Driftwood Media",
+    "customer": "Oakhollow Clinics",
+    "clauses": {
+      "payment_terms": {
+        "found": true,
+        "net_days": 30,
+        "late_fee_pct_per_month": 5.0,
+        "clause_type": "payment_terms",
+        "_variant": "high_fee"
+      },
+      "termination": {
+        "found": false,
+        "clause_type": "termination",
+        "_variant": "missing"
+      },
+      "liability_cap": {
+        "found": true,
+        "cap_months": 12,
+        "cap_multiple": 1.0,
+        "mutual": true,
+        "clause_type": "liability_cap",
+        "_variant": "meets"
+      },
+      "indemnification": {
+        "found": true,
+        "mutual": false,
+        "clause_type": "indemnification",
+        "_variant": "one_sided"
+      },
+      "confidentiality": {
+        "found": false,
+        "clause_type": "confidentiality",
+        "_variant": "missing"
+      },
+      "governing_law": {
+        "found": true,
+        "jurisdiction": "Delaware",
+        "clause_type": "governing_law",
+        "_variant": "meets"
+      },
+      "auto_renewal": {
+        "found": true,
+        "renewal_term_months": 12,
+        "opt_out_notice_days": 60,
+        "clause_type": "auto_renewal",
+        "_variant": "meets"
+      },
+      "ip_assignment": {
+        "found": false,
+        "clause_type": "ip_assignment",
+        "_variant": "missing"
+      }
+    }
+  },
+  "contract_12": {
+    "contract_id": "contract_12",
+    "vendor": "Solace Health Systems",
+    "customer": "Driftstone Capital",
+    "clauses": {
+      "payment_terms": {
+        "found": false,
+        "clause_type": "payment_terms",
+        "_variant": "missing"
+      },
+      "termination": {
+        "found": true,
+        "cure_period_days": 30,
+        "convenience_notice_days": 30,
+        "clause_type": "termination",
+        "_variant": "meets"
+      },
+      "liability_cap": {
+        "found": true,
+        "cap_months": 6,
+        "cap_multiple": 1.0,
+        "mutual": true,
+        "clause_type": "liability_cap",
+        "_variant": "short_window"
+      },
+      "indemnification": {
+        "found": false,
+        "clause_type": "indemnification",
+        "_variant": "missing"
+      },
+      "confidentiality": {
+        "found": true,
+        "survives_termination": true,
+        "clause_type": "confidentiality",
+        "_variant": "meets"
+      },
+      "governing_law": {
+        "found": true,
+        "jurisdiction": "Elbonia",
+        "clause_type": "governing_law",
+        "_variant": "unusual"
+      },
+      "auto_renewal": {
+        "found": true,
+        "renewal_term_months": 24,
+        "opt_out_notice_days": 60,
+        "clause_type": "auto_renewal",
+        "_variant": "long_term"
+      },
+      "ip_assignment": {
+        "found": true,
+        "assignment_scope": "limited",
+        "clause_type": "ip_assignment",
+        "_variant": "meets"
+      }
+    }
+  },
+  "contract_13": {
+    "contract_id": "contract_13",
+    "vendor": "Granite Compliance",
+    "customer": "Meridian Apparel",
+    "clauses": {
+      "payment_terms": {
+        "found": true,
+        "net_days": 30,
+        "late_fee_pct_per_month": 1.5,
+        "clause_type": "payment_terms",
+        "_variant": "meets"
+      },
+      "termination": {
+        "found": true,
+        "cure_period_days": 10,
+        "convenience_notice_days": 30,
+        "clause_type": "termination",
+        "_variant": "short_cure"
+      },
+      "liability_cap": {
+        "found": true,
+        "cap_months": 12,
+        "cap_multiple": 1.0,
+        "mutual": false,
+        "clause_type": "liability_cap",
+        "_variant": "one_sided"
+      },
+      "indemnification": {
+        "found": true,
+        "mutual": true,
+        "clause_type": "indemnification",
+        "_variant": "meets"
+      },
+      "confidentiality": {
+        "found": true,
+        "survives_termination": false,
+        "clause_type": "confidentiality",
+        "_variant": "no_survival"
+      },
+      "governing_law": {
+        "found": false,
+        "clause_type": "governing_law",
+        "_variant": "missing"
+      },
+      "auto_renewal": {
+        "found": true,
+        "renewal_term_months": 12,
+        "opt_out_notice_days": 180,
+        "clause_type": "auto_renewal",
+        "_variant": "long_optout"
+      },
+      "ip_assignment": {
+        "found": true,
+        "assignment_scope": "full",
+        "clause_type": "ip_assignment",
+        "_variant": "full_assignment"
+      }
+    }
+  },
+  "contract_14": {
+    "contract_id": "contract_14",
+    "vendor": "Lumen Workspace",
+    "customer": "Thistle & Vine Events",
+    "clauses": {
+      "payment_terms": {
+        "found": true,
+        "net_days": 60,
+        "late_fee_pct_per_month": 1.5,
+        "clause_type": "payment_terms",
+        "_variant": "net60"
+      },
+      "termination": {
+        "found": true,
+        "cure_period_days": 30,
+        "convenience_notice_days": null,
+        "clause_type": "termination",
+        "_variant": "no_convenience"
+      },
+      "liability_cap": {
+        "found": false,
+        "clause_type": "liability_cap",
+        "_variant": "missing"
+      },
+      "indemnification": {
+        "found": true,
+        "mutual": false,
+        "clause_type": "indemnification",
+        "_variant": "one_sided"
+      },
+      "confidentiality": {
+        "found": false,
+        "clause_type": "confidentiality",
+        "_variant": "missing"
+      },
+      "governing_law": {
+        "found": true,
+        "jurisdiction": "Delaware",
+        "clause_type": "governing_law",
+        "_variant": "meets"
+      },
+      "auto_renewal": {
+        "found": false,
+        "clause_type": "auto_renewal",
+        "_variant": "missing"
+      },
+      "ip_assignment": {
+        "found": false,
+        "clause_type": "ip_assignment",
+        "_variant": "missing"
+      }
+    }
+  },
+  "contract_15": {
+    "contract_id": "contract_15",
+    "vendor": "Cobalt Mesh Networks",
+    "customer": "Copperline Utilities",
+    "clauses": {
+      "payment_terms": {
+        "found": true,
+        "net_days": 30,
+        "late_fee_pct_per_month": 5.0,
+        "clause_type": "payment_terms",
+        "_variant": "high_fee"
+      },
+      "termination": {
+        "found": false,
+        "clause_type": "termination",
+        "_variant": "missing"
+      },
+      "liability_cap": {
+        "found": true,
+        "cap_months": 12,
+        "cap_multiple": 1.0,
+        "mutual": true,
+        "clause_type": "liability_cap",
+        "_variant": "meets"
+      },
+      "indemnification": {
+        "found": false,
+        "clause_type": "indemnification",
+        "_variant": "missing"
+      },
+      "confidentiality": {
+        "found": true,
+        "survives_termination": true,
+        "clause_type": "confidentiality",
+        "_variant": "meets"
+      },
+      "governing_law": {
+        "found": true,
+        "jurisdiction": "Elbonia",
+        "clause_type": "governing_law",
+        "_variant": "unusual"
+      },
+      "auto_renewal": {
+        "found": true,
+        "renewal_term_months": 12,
+        "opt_out_notice_days": 60,
+        "clause_type": "auto_renewal",
+        "_variant": "meets"
+      },
+      "ip_assignment": {
+        "found": true,
+        "assignment_scope": "limited",
+        "clause_type": "ip_assignment",
+        "_variant": "meets"
+      }
+    }
+  },
+  "contract_16": {
+    "contract_id": "contract_16",
+    "vendor": "Ember Analytics",
+    "customer": "Brightwell Publishing",
+    "clauses": {
+      "payment_terms": {
+        "found": false,
+        "clause_type": "payment_terms",
+        "_variant": "missing"
+      },
+      "termination": {
+        "found": true,
+        "cure_period_days": 30,
+        "convenience_notice_days": 30,
+        "clause_type": "termination",
+        "_variant": "meets"
+      },
+      "liability_cap": {
+        "found": true,
+        "cap_months": 6,
+        "cap_multiple": 1.0,
+        "mutual": true,
+        "clause_type": "liability_cap",
+        "_variant": "short_window"
+      },
+      "indemnification": {
+        "found": true,
+        "mutual": true,
+        "clause_type": "indemnification",
+        "_variant": "meets"
+      },
+      "confidentiality": {
+        "found": true,
+        "survives_termination": false,
+        "clause_type": "confidentiality",
+        "_variant": "no_survival"
+      },
+      "governing_law": {
+        "found": false,
+        "clause_type": "governing_law",
+        "_variant": "missing"
+      },
+      "auto_renewal": {
+        "found": true,
+        "renewal_term_months": 24,
+        "opt_out_notice_days": 60,
+        "clause_type": "auto_renewal",
+        "_variant": "long_term"
+      },
+      "ip_assignment": {
+        "found": true,
+        "assignment_scope": "full",
+        "clause_type": "ip_assignment",
+        "_variant": "full_assignment"
+      }
+    }
+  }
+}

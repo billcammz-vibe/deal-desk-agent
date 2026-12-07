@@ -1,0 +1,31 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into between Granite Compliance ("Vendor") and Meridian Apparel ("Customer"), collectively the "Parties".
+
+1. SERVICES. Vendor shall provide Customer with access to its software platform and related support services as described in one or more order forms referencing this Agreement.
+
+2. PAYMENT TERMS.
+Customer shall pay all invoiced fees within thirty (30) days of the invoice date ("Net 30"). Any amount not paid when due shall accrue a late fee of 1.5% per month on the outstanding balance.
+
+3. TERMINATION.
+Either party may terminate for material breach if such breach remains uncured ten (10) days after written notice of the breach. Either party may terminate for convenience upon thirty (30) days' prior written notice.
+
+4. LIMITATION OF LIABILITY.
+VENDOR'S AGGREGATE LIABILITY ARISING OUT OF THIS AGREEMENT SHALL NOT EXCEED THE FEES PAID BY CUSTOMER IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM. CUSTOMER'S LIABILITY TO VENDOR SHALL REMAIN UNCAPPED.
+
+5. INDEMNIFICATION.
+Each party shall indemnify, defend, and hold harmless the other party from and against any third-party claims arising from its breach of this Agreement or infringement of intellectual property rights. This obligation is mutual.
+
+6. CONFIDENTIALITY.
+Each party shall protect the other's Confidential Information using no less than reasonable care during the Term. These obligations terminate automatically upon expiration or termination of this Agreement.
+
+7. RENEWAL.
+This Agreement automatically renews for successive twelve (12) month terms unless either party provides written notice of non-renewal at least one hundred eighty (180) days before the end of the then-current term.
+
+8. INTELLECTUAL PROPERTY.
+All intellectual property rights in any work product, customization, or configuration created under this Agreement, including Vendor's pre-existing IP incorporated therein, are hereby fully assigned to and owned exclusively by Customer.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date set forth in the applicable order form.
+
+Granite Compliance (Vendor)
+Meridian Apparel (Customer)

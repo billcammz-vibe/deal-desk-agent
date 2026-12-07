@@ -1,0 +1,22 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into between Lumen Workspace ("Vendor") and Thistle & Vine Events ("Customer"), collectively the "Parties".
+
+1. SERVICES. Vendor shall provide Customer with access to its software platform and related support services as described in one or more order forms referencing this Agreement.
+
+2. PAYMENT TERMS.
+Customer shall pay all invoiced fees within sixty (60) days of the invoice date ("Net 60"). Any amount not paid when due shall accrue a late fee of 1.5% per month on the outstanding balance.
+
+3. TERMINATION.
+Either party may terminate for material breach if such breach remains uncured thirty (30) days after written notice of the breach. Neither party may terminate this Agreement for convenience during the Term.
+
+4. INDEMNIFICATION.
+Customer shall indemnify, defend, and hold harmless Vendor from and against any third-party claims arising from Customer's use of the Service. Vendor has no corresponding indemnification obligation to Customer.
+
+5. GOVERNING LAW.
+This Agreement shall be governed by the laws of the State of Delaware, without regard to its conflict of laws principles.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date set forth in the applicable order form.
+
+Lumen Workspace (Vendor)
+Thistle & Vine Events (Customer)

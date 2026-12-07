@@ -1,0 +1,28 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into between Qubit Logistics ("Vendor") and Sunset Manufacturing ("Customer"), collectively the "Parties".
+
+1. SERVICES. Vendor shall provide Customer with access to its software platform and related support services as described in one or more order forms referencing this Agreement.
+
+2. PAYMENT TERMS.
+Customer shall pay all invoiced fees within thirty (30) days of the invoice date ("Net 30"). Any amount not paid when due shall accrue a late fee of 5% per month on the outstanding balance.
+
+3. LIMITATION OF LIABILITY.
+EACH PARTY'S AGGREGATE LIABILITY ARISING OUT OF THIS AGREEMENT SHALL NOT EXCEED THE FEES PAID OR PAYABLE BY CUSTOMER IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM. THIS LIMITATION APPLIES EQUALLY TO BOTH PARTIES.
+
+4. CONFIDENTIALITY.
+Each party shall protect the other's Confidential Information using no less than reasonable care. These confidentiality obligations shall survive termination or expiration of this Agreement.
+
+5. GOVERNING LAW.
+This Agreement shall be governed by the laws of the Republic of Elbonia, without regard to its conflict of laws principles.
+
+6. RENEWAL.
+This Agreement automatically renews for successive twelve (12) month terms unless either party provides written notice of non-renewal at least sixty (60) days before the end of the then-current term.
+
+7. INTELLECTUAL PROPERTY.
+Each party retains all right, title, and interest in its pre-existing intellectual property. Vendor grants Customer a limited, non-exclusive license to use the Service during the Term. No ownership is transferred.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date set forth in the applicable order form.
+
+Qubit Logistics (Vendor)
+Sunset Manufacturing (Customer)
