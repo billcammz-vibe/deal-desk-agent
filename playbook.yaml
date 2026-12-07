@@ -1,0 +1,102 @@
+name: Standard Customer-Side SaaS Playbook
+version: "1.0"
+rules:
+  - id: liability-cap-12mo
+    clause_type: liability_cap
+    title: Liability capped at 12 months' fees, applied mutually
+    preferred_position: >
+      Each party's aggregate liability is capped at the fees paid or payable in the
+      12 months preceding the claim, and the cap applies mutually.
+    rationale: Uncapped liability or a high multiple creates open-ended financial exposure.
+    min_cap_months: 12
+    max_cap_multiple: 1.0
+    require_mutual: true
+    severity_if_missing: high
+    severity_if_deviates: high
+
+  - id: termination-cause-cure-30d
+    clause_type: termination
+    title: 30-day cure period before termination for cause
+    preferred_position: >
+      Termination for material breach is permitted only if the breach remains
+      uncured 30 days after written notice.
+    rationale: Protects against abrupt termination for a curable issue.
+    min_cure_period_days: 30
+    severity_if_missing: medium
+    severity_if_deviates: low
+
+  - id: termination-convenience-30d
+    clause_type: termination
+    title: Termination for convenience on 30 days' notice
+    preferred_position: >
+      Either party may terminate for convenience on 30 days' written notice.
+    rationale: Prevents lock-in to an underperforming vendor.
+    max_convenience_notice_days: 30
+    severity_if_missing: low
+    severity_if_deviates: medium
+
+  - id: auto-renewal-optout-60d
+    clause_type: auto_renewal
+    title: Auto-renewal capped at 12 months with a 60-day-or-shorter opt-out window
+    preferred_position: >
+      No auto-renewal; or, if present, the renewal term is 12 months or less and the
+      opt-out notice is 60 days or less before the renewal date.
+    rationale: Long terms or long opt-out windows trap the customer into unwanted renewals.
+    max_renewal_term_months: 12
+    max_opt_out_notice_days: 60
+    severity_if_missing: low
+    severity_if_deviates: medium
+
+  - id: payment-net-30
+    clause_type: payment_terms
+    title: Net 30 with a modest late fee
+    preferred_position: >
+      Invoices are due Net 30; any late fee is 1.5% per month or less.
+    rationale: Aggressive payment terms strain cash flow and budgeting.
+    max_net_days: 30
+    max_late_fee_pct_per_month: 1.5
+    severity_if_missing: low
+    severity_if_deviates: low
+
+  - id: indemnification-mutual
+    clause_type: indemnification
+    title: Mutual indemnification
+    preferred_position: >
+      Indemnification obligations (e.g., for IP infringement and confidentiality
+      breaches) apply equally to both parties.
+    rationale: One-sided indemnification leaves the customer exposed with no reciprocal protection.
+    require_mutual: true
+    severity_if_missing: medium
+    severity_if_deviates: high
+
+  - id: confidentiality-survives
+    clause_type: confidentiality
+    title: Confidentiality obligations survive termination
+    preferred_position: >
+      Confidentiality obligations survive termination of the agreement.
+    rationale: Without survival, sensitive information loses protection the moment the deal ends.
+    require_survives_termination: true
+    severity_if_missing: medium
+    severity_if_deviates: medium
+
+  - id: governing-law-preferred
+    clause_type: governing_law
+    title: Governing law in a neutral, preferred jurisdiction
+    preferred_position: >
+      Governing law is Delaware, California, or New York; avoid jurisdictions that
+      heavily favor the vendor's home court.
+    rationale: An unfamiliar or vendor-favoring jurisdiction raises litigation cost and risk.
+    preferred_jurisdictions: ["Delaware", "California", "New York"]
+    severity_if_missing: low
+    severity_if_deviates: low
+
+  - id: ip-assignment-limited
+    clause_type: ip_assignment
+    title: Limited, license-based IP grant -- not a full ownership transfer
+    preferred_position: >
+      Each party retains ownership of its pre-existing IP; only a limited license
+      is granted for the term of the agreement.
+    rationale: A full assignment of IP ownership is rarely necessary and gives up leverage.
+    disallowed_scope: full
+    severity_if_missing: medium
+    severity_if_deviates: high
