@@ -61,19 +61,19 @@ class Clause(BaseModel):
     summary: str = Field(description="One-line plain-English paraphrase.")
 
     # liability_cap
-    cap_months: Optional[int] = None
-    cap_multiple: Optional[float] = None
+    cap_months: Optional[int] = Field(default=None, ge=0)
+    cap_multiple: Optional[float] = Field(default=None, ge=0)
     # liability_cap / indemnification
     mutual: Optional[bool] = None
     # termination
-    cure_period_days: Optional[int] = None
-    convenience_notice_days: Optional[int] = None
+    cure_period_days: Optional[int] = Field(default=None, ge=0)
+    convenience_notice_days: Optional[int] = Field(default=None, ge=0)
     # auto_renewal
-    renewal_term_months: Optional[int] = None
-    opt_out_notice_days: Optional[int] = None
+    renewal_term_months: Optional[int] = Field(default=None, ge=0)
+    opt_out_notice_days: Optional[int] = Field(default=None, ge=0)
     # payment_terms
-    net_days: Optional[int] = None
-    late_fee_pct_per_month: Optional[float] = None
+    net_days: Optional[int] = Field(default=None, ge=0)
+    late_fee_pct_per_month: Optional[float] = Field(default=None, ge=0)
     # confidentiality
     survives_termination: Optional[bool] = None
     # governing_law
