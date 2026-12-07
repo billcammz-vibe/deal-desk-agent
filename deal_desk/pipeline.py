@@ -1,7 +1,7 @@
-"""Wires the orchestrator, the critic's single revision pass, the approval gate,
-and the export step into one run. This is the one place that knows the overall
-shape of a run -- everything it calls is itself agentic or deterministic, never
-a second copy of the sequencing logic."""
+"""Wires the shared agent run (orchestrator -> critic -> optional revision, see
+agent_run.py) to the approval gate and the export step. This is the one place
+that knows a *run* ends with writing a file -- the eval harness reuses run_agent
+directly and never exports anything."""
 
 from __future__ import annotations
 
@@ -10,10 +10,10 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Optional
 
-from deal_desk.critic import CriticVerdict, run_critic
+from deal_desk.agent_run import run_agent
+from deal_desk.critic import CriticVerdict
 from deal_desk.guardrails import ApprovalCallback, ApprovalDenied, ApprovalRequest, require_approval
 from deal_desk.models import NegotiationBrief
-from deal_desk.orchestrator import run_orchestrator
 from deal_desk.run_state import RunState
 from deal_desk.trace import Trace
 
@@ -39,26 +39,11 @@ def run_pipeline(
 ) -> PipelineResult:
     trace = Trace.start(contract_name)
     run_state = RunState(contract_text=contract_text, contract_name=contract_name)
-    critic_history: list[CriticVerdict] = []
 
     try:
-        result = run_orchestrator(run_state, trace, model=orchestrator_model)
-        verdict = run_critic(run_state, result.brief, trace, model=critic_model)
-        critic_history.append(verdict)
-
-        if not verdict.approved:
-            revised = run_orchestrator(
-                run_state,
-                trace,
-                model=orchestrator_model,
-                resume_messages=result.messages,
-                revision_notes=verdict.notes,
-            )
-            second_verdict = run_critic(run_state, revised.brief, trace, model=critic_model)
-            critic_history.append(second_verdict)
-            final_brief = revised.brief
-        else:
-            final_brief = result.brief
+        agent_result = run_agent(
+            run_state, trace, orchestrator_model=orchestrator_model, critic_model=critic_model
+        )
 
         require_approval(
             approval_callback,
@@ -68,11 +53,14 @@ def run_pipeline(
                 payload={"contract_name": contract_name},
             ),
         )
-        exported_path = _export(final_brief, trace.run_id, export_dir)
+        exported_path = _export(agent_result.brief, trace.run_id, export_dir)
 
         trace.finish("success")
         return PipelineResult(
-            brief=final_brief, trace=trace, critic_history=critic_history, exported_path=exported_path
+            brief=agent_result.brief,
+            trace=trace,
+            critic_history=agent_result.critic_history,
+            exported_path=exported_path,
         )
 
     except ApprovalDenied:
