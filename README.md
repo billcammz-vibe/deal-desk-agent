@@ -27,12 +27,12 @@ flowchart LR
 
 1. The **orchestrator** is a model in a loop. It chooses which of the five tools to call and in what order.
 2. A model extracts 8 clause types and drafts the new wording. **Plain Python scores the risk** against the rules in [`playbook.yaml`](playbook.yaml).
-3. The **critic** is a separate model call that sees only the contract and the draft. It can send the draft back once.
+3. The **critic** is a separate model call that sees only the contract, the rules and the draft. It marks each check as passed or failed, and any failure sends the draft back once.
 4. The command line asks before it saves the brief. The web page shows the brief and offers a download.
 
 ## Results
 
-**Unit tests:** 79 passing, with no API key or network needed.
+**Unit tests:** 87 passing, with no API key or network needed.
 
 ```bash
 pytest
@@ -50,14 +50,19 @@ Results from 2026-12-22, all 16 contracts, Claude Haiku 5.5 for every step:
 | What was measured | Result |
 |---|---|
 | Found, or correctly reported missing, each clause | 128 of 128 |
-| Exact details right (days, percentages, scope) | 131 of 151 (87%) |
+| Exact details right (days, percentages, scope) | 130 of 151 (86%) |
 | Rule checks right (meets, breaks or missing) | 138 of 144 (96%) |
 | Contracts with every clause and rule check right | 11 of 16 (69%) |
-| Cost of the full run | about $0.13 |
+| Correct final briefs the critic approved | 10 of 11 |
+| Wrong final briefs the critic rejected | 5 of 5 |
+| Planted severity errors the critic caught | 14 of 14 |
+| Cost of the full run | about $0.11 |
 
 Finding a clause is the easy part. Getting every detail right is harder, which is why a person still needs to check the output.
 
-**The critic isn't useful yet.** It caught all 14 errors I planted, but it also rejected all 16 normal first drafts and all 16 revised ones. A reviewer that rejects everything tells you nothing.
+**The critic used to reject everything.** An earlier version caught every planted error, but it also rejected all 16 first drafts and all 16 revisions, so its verdict meant nothing. It had never been given the rules it was told to check. It now gets them, and code turns its pass/fail checks into the verdict. I tuned it on these same 16 contracts, so expect it to do worse on new ones.
+
+**It also found a bug.** All five wrong briefs say Delaware law breaks a rule that allows Delaware. The contract says "State of Delaware", and the rule check only accepts an exact match.
 
 This is one run, and results will vary a little each time.
 
@@ -104,7 +109,7 @@ python -m deal_desk run eval/gold/contract_01.txt
 ## Known limits
 
 - This is a portfolio project, not legal advice. A person should check every result.
-- The critic rejected every draft in the latest eval. It is told to check the draft against the playbook but isn't given the playbook text, which may be part of the reason.
+- The rule check treats "State of Delaware" and "Delaware" as different places, so it can flag an allowed state. The critic notices, but a revision can't fix it.
 - If the critic rejects the second draft too, the brief is still saved, with no warning in the file.
 - If a clause is extracted again during a revision, the brief can keep its old risk score.
 - The command line asks for approval before it prints the brief. The web page has no approval step.

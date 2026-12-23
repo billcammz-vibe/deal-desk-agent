@@ -74,6 +74,7 @@ def run_one_contract(contract_id: str, record: dict, *, orchestrator_model, crit
         "verdicts": verdicts,
         "success": success,
         "critic_rounds": len(agent_result.critic_history),
+        "critic_approved": agent_result.critic_history[-1].approved,
         "fault_eligible": fault_eligible,
         "fault_caught": fault_caught,
         "input_tokens": trace.total_input_tokens,
@@ -150,6 +151,9 @@ def main() -> None:
         f"{(fault_caught_count / fault_eligible_count) if fault_eligible_count else float('nan'):.3f}  "
         f"({fault_caught_count}/{fault_eligible_count} eligible contracts)"
     )
+    correct = [r for r in rows if r["success"]]
+    false_alarms = sum(not r["critic_approved"] for r in correct)
+    print(f"Critic false alarms:               {false_alarms}/{len(correct)} correct final briefs rejected")
     print(f"Avg critic rounds per contract:   {critic_rounds_total / n:.2f}")
     print(f"Avg tool calls per contract:       {tool_calls_total / n:.2f}")
     print(f"Avg tokens per contract:           {input_tokens_total / n:.0f} in / {output_tokens_total / n:.0f} out")
@@ -167,6 +171,7 @@ def main() -> None:
                 "critic_catch_rate": (fault_caught_count / fault_eligible_count) if fault_eligible_count else None,
                 "fault_eligible_count": fault_eligible_count,
                 "fault_caught_count": fault_caught_count,
+                "critic_false_alarms": false_alarms,
                 "avg_critic_rounds": critic_rounds_total / n,
                 "avg_tool_calls": tool_calls_total / n,
                 "avg_input_tokens": input_tokens_total / n,
