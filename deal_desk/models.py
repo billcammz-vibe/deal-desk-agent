@@ -133,6 +133,18 @@ class Redline(BaseModel):
     rationale: str
 
 
+class CriticCheck(BaseModel):
+    item: str
+    finding: str
+    is_error: bool
+
+
+class CriticReview(BaseModel):
+    """The critic's raw submission. An empty review is invalid, so it can't pass as an approval."""
+
+    checks: list[CriticCheck] = Field(min_length=1)
+
+
 class NegotiationBrief(BaseModel):
     schema_version: str = "1.0"
     contract_name: str
